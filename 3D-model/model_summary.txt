@@ -1,0 +1,16 @@
+Option C board-by-board model: 5758 parts
+  Electrical   128
+  Envelope     21
+  Floor        381
+  Foundation   1008
+  HVAC         75
+  Hardware     607
+  Openings     22
+  Plumbing     200
+  Porches      188
+  Roof         500
+  Sheathing    150
+  Supports     866
+  Walls        567
+  Wiring       1033
+  Wood stove   12

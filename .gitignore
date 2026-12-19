@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+.claude/
+.review-work/
+__pycache__/
+*.py[cod]
+*.FCBak
+.env*
+/cost-estimate/
+/WEBSITE_HANDOFF.md
+/scripts/make_public.sh
